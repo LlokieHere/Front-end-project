@@ -1,0 +1,117 @@
+html,
+body {
+    min-height: 100%;
+    margin: 0;
+    color: #111844;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(#FF5722, #303841 50%);
+}
+
+h2{
+    font-family: "Black Ops One";
+}
+
+h3{
+    font-size: 20px
+}
+
+p{
+    margin: 20px 0;
+}
+
+img[alt="banner"] {
+    width: 100%;
+    display: block;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+img[alt="pfp"] {
+    position: absolute;
+    left: 50%;
+    bottom: -75px;      /* <----- Kaleil*/
+    transform: translateX(-50%);
+    width: 150px;
+    border-radius: 50%;
+}
+
+.container {
+    display: flex;
+    margin-top: 30px;;
+    justify-content: center; /* Horizontal */
+    align-items: center;     /* Vertical */
+    min-height: 50vh;
+    
+}
+
+.wrapper{
+    width: 40%;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 10px#FF5722;
+    background-color: #F5F5F5;
+    border: #303841;
+}
+
+.banner {
+    position: relative;
+}
+
+.information{
+    font-family: "Open Sans";
+    font-size: 15px;
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 30px;;
+}
+
+.stats{
+   display: flex;
+    justify-content: center;
+    gap: 30px; 
+}
+
+.skills-info {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.skill-item {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    color: #FF5722;
+
+    font-size: 12px;
+    background-color: #FFCE99;
+    border: 2px solid #FFA239;
+    border-radius: 15px;
+
+    padding: 2px 15px; 
+}
+
+.skill-item p {
+    margin: 0;
+}
+
+.stats-item{
+    color: #0A2947;
+    width: 80px;
+    padding: 1px 15px;
+    border-bottom: 5px solid #F5F5F5;
+    cursor: pointer;
+    transition: border-bottom 0.15s ease-in-out;
+}
+
+.stats-item p{
+    font-weight: 500;
+    color: #0A294780; /* 50% *//* 40% */
+}
+
+.stats-item:hover{
+    border-bottom: 5px solid #0A2947;
+}
